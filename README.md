@@ -124,7 +124,9 @@ gcc -Wall -Wextra -o wallet wallet.c
 
 ## Project Preview
 
-![CLI Wallet Tracker Preview](https://github.com/user-attachments/assets/77d6d88e-8931-429d-a300-54480ba81074)
+![CLI Wallet Tracker Preview]
+
+https://github.com/user-attachments/assets/77d6d88e-8931-429d-a300-54480ba81074
 
 ---
 
